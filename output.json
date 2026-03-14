@@ -1,0 +1,144 @@
+{
+  "stats": {
+    "total_processed": 50,
+    "valid_unique": 33,
+    "messages_sent": 33,
+    "duplicates_ignored": 4,
+    "invalid_numbers": 10,
+    "missing_names": 3
+  },
+  "messages": [
+    {
+      "name": "Deo",
+      "phone": "256700000001"
+    },
+    {
+      "name": "Aisha",
+      "phone": "256780000002"
+    },
+    {
+      "name": "Grace",
+      "phone": "256750000004"
+    },
+    {
+      "name": "Kevin",
+      "phone": "256760000006"
+    },
+    {
+      "name": "Patricia",
+      "phone": "256710000008"
+    },
+    {
+      "name": "James",
+      "phone": "256720000009"
+    },
+    {
+      "name": "Rose",
+      "phone": "256730000011"
+    },
+    {
+      "name": "Martha",
+      "phone": "256740000013"
+    },
+    {
+      "name": "Esther",
+      "phone": "256750000014"
+    },
+    {
+      "name": "Rebecca",
+      "phone": "256760000016"
+    },
+    {
+      "name": "David",
+      "phone": "256780000018"
+    },
+    {
+      "name": "Juliet",
+      "phone": "256790000019"
+    },
+    {
+      "name": "Isaac",
+      "phone": "256700000020"
+    },
+    {
+      "name": "Mercy",
+      "phone": "256710000021"
+    },
+    {
+      "name": "Agnes",
+      "phone": "256720000023"
+    },
+    {
+      "name": "Daniel",
+      "phone": "256730000024"
+    },
+    {
+      "name": "Emmanuel",
+      "phone": "256740000025"
+    },
+    {
+      "name": "Flavia",
+      "phone": "256750000026"
+    },
+    {
+      "name": "Irene",
+      "phone": "256770000028"
+    },
+    {
+      "name": "Joel",
+      "phone": "256780000029"
+    },
+    {
+      "name": "Michael",
+      "phone": "256700000031"
+    },
+    {
+      "name": "Naomi",
+      "phone": "256710000032"
+    },
+    {
+      "name": "Prossy",
+      "phone": "256720000033"
+    },
+    {
+      "name": "Ritah",
+      "phone": "256740000035"
+    },
+    {
+      "name": "Simon",
+      "phone": "256750000036"
+    },
+    {
+      "name": "Tom",
+      "phone": "256760000037"
+    },
+    {
+      "name": "Umar",
+      "phone": "256770000038"
+    },
+    {
+      "name": "Vivian",
+      "phone": "256780000039"
+    },
+    {
+      "name": "Xavier",
+      "phone": "256700000041"
+    },
+    {
+      "name": "Yvonne",
+      "phone": "256710000042"
+    },
+    {
+      "name": "Zainab",
+      "phone": "256720000043"
+    },
+    {
+      "name": "Allan",
+      "phone": "256730000044"
+    },
+    {
+      "name": "Betty",
+      "phone": "256740000045"
+    }
+  ]
+}

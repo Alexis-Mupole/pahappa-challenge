@@ -1,0 +1,41 @@
+Sending to 256700000001: Hello Deo, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256780000002: Hello Aisha, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256750000004: Hello Grace, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256760000006: Hello Kevin, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256710000008: Hello Patricia, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256720000009: Hello James, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256730000011: Hello Rose, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256740000013: Hello Martha, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256750000014: Hello Esther, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256760000016: Hello Rebecca, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256780000018: Hello David, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256790000019: Hello Juliet, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256700000020: Hello Isaac, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256710000021: Hello Mercy, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256720000023: Hello Agnes, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256730000024: Hello Daniel, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256740000025: Hello Emmanuel, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256750000026: Hello Flavia, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256770000028: Hello Irene, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256780000029: Hello Joel, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256700000031: Hello Michael, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256710000032: Hello Naomi, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256720000033: Hello Prossy, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256740000035: Hello Ritah, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256750000036: Hello Simon, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256760000037: Hello Tom, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256770000038: Hello Umar, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256780000039: Hello Vivian, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256700000041: Hello Xavier, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256710000042: Hello Yvonne, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256720000043: Hello Zainab, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256730000044: Hello Allan, you are welcome to the Pahappa Programming Challenge Sprint
+Sending to 256740000045: Hello Betty, you are welcome to the Pahappa Programming Challenge Sprint
+
+--- Summary ---
+Total processed: 50
+Valid unique contacts: 33
+Messages sent: 33
+Duplicates ignored: 4
+Invalid numbers ignored: 10
+Missing names: 3

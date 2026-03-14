@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pahappa Programming Challenge - Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #1a1a2e;
+            min-height: 100vh;
+            padding: 20px;
+            color: #fff;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            color: #00d9ff;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        .team-info {
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(0,217,255,0.1);
+            border-radius: 10px;
+            display: inline-block;
+        }
+        .team-name {
+            font-size: 1.5rem;
+            color: #ffd700;
+            font-weight: bold;
+        }
+        .team-members {
+            margin-top: 10px;
+            color: #aaa;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,217,255,0.2);
+        }
+        .stat-card h3 {
+            color: #00d9ff;
+            font-size: 1rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .stat-card .value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+        }
+        .stat-card.primary {
+            background: #0066ff;
+        }
+        .stat-card.primary .value {
+            color: #fff;
+        }
+        .stat-card.success {
+            background: #00aa55;
+        }
+        .stat-card.warning {
+            background: #cc6600;
+        }
+        .stat-card.danger {
+            background: #c0392b;
+        }
+        .section-title {
+            color: #00d9ff;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #00d9ff;
+        }
+        .table-container {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        thead {
+            background: rgba(0,0,0,0.3);
+        }
+        th {
+            padding: 15px;
+            text-align: left;
+            color: #00d9ff;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        td {
+            padding: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        tbody tr {
+            transition: background 0.3s;
+        }
+        tbody tr:hover {
+            background: rgba(0,217,255,0.1);
+        }
+        tbody tr:nth-child(even) {
+            background: rgba(255,255,255,0.05);
+        }
+        .message-cell {
+            max-width: 400px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pahappa Programming Challenge Sprint 2026</h1>
+            <p>Data Processing Dashboard</p>
+            <div class="team-info">
+                <div class="team-name">Group 1</div>
+                <div class="team-members">Team Members: Alexis and Team</div>
+            </div>
+        </header>
+
+        <section>
+            <h2 class="section-title">Processing Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card primary">
+                    <h3>Total Processed</h3>
+                    <div class="value" id="total-processed">-</div>
+                </div>
+                <div class="stat-card success">
+                    <h3>Valid Unique Contacts</h3>
+                    <div class="value" id="valid-unique">-</div>
+                </div>
+                <div class="stat-card success">
+                    <h3>Messages Sent</h3>
+                    <div class="value" id="messages-sent">-</div>
+                </div>
+                <div class="stat-card warning">
+                    <h3>Duplicates Ignored</h3>
+                    <div class="value" id="duplicates-ignored">-</div>
+                </div>
+                <div class="stat-card danger">
+                    <h3>Invalid Numbers</h3>
+                    <div class="value" id="invalid-numbers">-</div>
+                </div>
+                <div class="stat-card danger">
+                    <h3>Missing Names</h3>
+                    <div class="value" id="missing-names">-</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Sent Messages</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Message</th>
+                        </tr>
+                    </thead>
+                    <tbody id="messages-table">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer>
+            <p>Pahappa Limited - Programming Challenge Sprint 2026</p>
+        </footer>
+    </div>
+
+    <script>
+        fetch('output.json')
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('total-processed').textContent = data.stats.total_processed;
+                document.getElementById('valid-unique').textContent = data.stats.valid_unique;
+                document.getElementById('messages-sent').textContent = data.stats.messages_sent;
+                document.getElementById('duplicates-ignored').textContent = data.stats.duplicates_ignored;
+                document.getElementById('invalid-numbers').textContent = data.stats.invalid_numbers;
+                document.getElementById('missing-names').textContent = data.stats.missing_names;
+
+                const tbody = document.getElementById('messages-table');
+                data.messages.forEach((msg, index) => {
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${index + 1}</td>
+                        <td>${msg.name}</td>
+                        <td>${msg.phone}</td>
+                        <td class="message-cell">Hello ${msg.name}, you are welcome to the Pahappa Programming Challenge Sprint</td>
+                    `;
+                    tbody.appendChild(row);
+                });
+            })
+            .catch(error => console.error('Error loading data:', error));
+    </script>
+</body>
+</html>
